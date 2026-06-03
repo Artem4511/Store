@@ -1,0 +1,244 @@
+<!DOCTYPE html><html lang=ru><meta charset=UTF-8><meta name=viewport content="width=device-width, initial-scale=1.0"><title>Store</title><link rel=stylesheet href=Store.43f9997f.css><link rel=icon href=logo.e875a941.webp><link rel=preconnect href=https://fonts.googleapis.com><link rel=preconnect href=https://fonts.gstatic.com crossorigin><link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&amp;display=swap" rel=stylesheet><body>
+    <header>
+      <div class=container>
+        <div class=nav-dekstop>
+          <img class=logo-img src=logo.e875a941.webp alt=logo>
+          <p class=logo-title>Artem</p>
+          <nav class=nav>
+            <a href=# class=nav__el>о нас</a>
+            <a href=#movieList class=nav__el>список</a>
+            <a href=#movieSearch class=nav__el>поиск</a>
+            <a href=# class=nav__el>контакты</a>
+          </nav>
+        </div>
+        <div class=burger-btn-wrapper>
+          <button class=burger-btn1>
+            <img class=burger-btn__img src=burger-btn.6e20d552.png alt=меню>
+          </button>
+          <button class="burger-btn js-burger-btn">
+            <img class=burger-btn__img src=burger-btn.6e20d552.png alt=меню>
+          </button>
+        </div>
+        <div class="burger js-burger">
+          <div class="burger__content js-burger__content">
+            <img class=burger__logo-img src=logo.e875a941.webp alt=logo>
+            <h1 class=burger__logo-title>Artem</h1>
+            <nav class=burger__nav>
+              <a href=# class="burger__nav__el js-burger__nav__el">о нас</a>
+              <a href=#movieList class="burger__nav__el js-burger__nav__el">список</a>
+              <a href=#movieSearch class="burger__nav__el js-burger__nav__el">поиск</a>
+              <a href=# class="burger__nav__el js-burger__nav__el">контакты</a>
+            </nav>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="BASKET-BTN js-BASKET-BTN">
+        <button class="basket-btn js-basket-btn">
+          <img class=basket-btn__img src=base-basket.e20d6309.png alt=корзина>
+        </button>
+      </section>
+
+      <section class="BASKET js-BASKET">
+        <div class="basket-wrapper js-basket-wrapper">
+          <div class="basket-content js-basket-content">
+            <button class="basket__exit js-basket__exit">
+              <img class=basket__exit__img src=Exit.f0809f0c.png alt=exit>
+            </button>
+            <h2 class=basket__title>Корзина</h2>
+            <ul class="basket__list js-basket__list"></ul>
+            <button class="base-basket js-base-basket">
+              <img class=base-basket__img src=base-basket.e20d6309.png alt=img>
+              Корзина
+            </button>
+            <div class="basket__placing-place hidden js-basket__placing-place">
+              <h3 class=basket__placing-place__sum>
+                Сумма: $ <span class="js-sum-basket sum-basket">0</span>
+              </h3>
+              <button class="base-basket js-basket__placing-place__btn">
+                <img class=base-basket__img src=base-basket.e20d6309.png alt=img>
+                Оформление
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="BASELIST js-BASELIST">
+        <div class=container>
+          <ul class="base-list js-base-list"></ul>
+        </div>
+      </section>
+
+      <section class="INFOPRODUCT hidden js-INFOPRODUCT">
+        <div class=container>
+          <div class="info-product js-info-product"></div>
+        </div>
+      </section>
+
+      <section class="BASE-BASKET hidden js-BASE-BASKET">
+        <div class=container>
+          <button class="base-basket__exit js-base-basket__exit">
+            &lt; Список товаров
+          </button>
+          <h1 class=base-basket__title>Проверь корзину</h1>
+          <ul class="base-basket__list js-base-basket__list"></ul>
+        </div>
+      </section>
+
+      <section class="hidden js-PLACING">
+        <div class=container>
+          <button class="js-placing__exit placing__exit">
+            &lt; Назад в корзину
+          </button>
+          <button class="hidden js-placing__fullexit placing__exit">
+            &lt; Список товаров
+          </button>
+          <h1 class="js-order__number order__number"></h1>
+          <div class=placing__adress>
+            <h2 class=placing__adress__title>АДРЕС ДОСТАВКИ</h2>
+            <div class=placing__adress__content>
+              <div class=placing__adress__info>
+                <h3 class="js-placing__adress__name placing__adress__name">
+                  Витя Иванов
+                </h3>
+                <h3 class="js-placing__adress__street placing__adress__street">
+                  Ленинградский проспект, 27
+                </h3>
+                <h3 class="js-placing__adress__city placing__adress__city">
+                  Москва
+                </h3>
+                <h3 class="js-placing__adress__tel placing__adress__tel">
+                  +7 999 999 99 99
+                </h3>
+              </div>
+              <div class=placing__adress__change-wrapper>
+                <button class="js-placing__adress__change placing__adress__change">
+                  Изменить
+                </button>
+              </div>
+              <div class="js-popup popup">
+                <div class="js-popup__content popup__content">
+                  <ul class=popup-adress__list>
+                    <li class=popup-adress__list__item>
+                      <h4 class=popup-adress__list__title>Имя</h4>
+                      <input id=name class=popup-adress__list__input placeholder="Витя Иванов">
+                    </li>
+                    <li class=popup-adress__list__item>
+                      <h4 class=popup-adress__list__title>Улица, дом</h4>
+                      <input id=street class=popup-adress__list__input placeholder="Ленинградский проспект, 27">
+                    </li>
+                    <li class=popup-adress__list__item>
+                      <h4 class=popup-adress__list__title>Город</h4>
+                      <input id=city class=popup-adress__list__input placeholder=Москва>
+                    </li>
+                    <li class=popup-adress__list__item>
+                      <h4 class=popup-adress__list__title>Телефон</h4>
+                      <input id=tel class=popup-adress__list__input placeholder="+7 999 999 99 99">
+                    </li>
+                    <li class=popup-adress__list__item>
+                      <button class="js-popup-adress__list__btn popup-save__list__btn">
+                        Сохранить
+                      </button>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class=placing__pay>
+            <h2 class=placint__pay__title>СПОСОБ ОПЛАТЫ</h2>
+            <div class=placing__pay__content>
+              <div class=placing__pay__way>
+                <img src=card.28149bf5.png alt=img class="js-placing__pay__img placing__pay__img">
+                <h3 class="js-placing__pay__text placing__pay__text">
+                  Оплата картой при получении
+                </h3>
+              </div>
+              <div class=placing__pay__change-wrapper>
+                <button class="js-placing__pay__change placing__pay__change">
+                  Изменить
+                </button>
+              </div>
+              <div class="js-popup-pay popup">
+                <div class="js-popup__content-pay popup__content">
+                  <ul class=popup-pay__list>
+                    <li>
+                      <input type=radio id=payCardInput class="js-popup-pay__input popup-pay__input" name=pay_group value=card checked>
+                      <label for=payCardInput class=popup-pay__label>
+                        <span class=popup-pay__label__radio></span>
+                        <span class=popup-pay__label__text>Оплата картой при получении</span>
+                      </label>
+                    </li>
+                    <li>
+                      <input type=radio id=payCashInput class="js-popup-pay__input popup-pay__input" name=pay_group value=cash>
+                      <label for=payCashInput class=popup-pay__label>
+                        <span class=popup-pay__label__radio></span>
+                        <span class=popup-pay__label__text>Оплата наличными при получении</span>
+                      </label>
+                    </li>
+                    <li>
+                      <button class="js-popup-pay__list__btn popup-save__list__btn">
+                        Сохранить
+                      </button>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class=placing__basket>
+            <h2 class="js-placing__basket__title placing__basket__title">ПРОВЕРЬ КОРЗИНУ</h2>
+            <ul class="js-placing__basket__list placing__basket__list"></ul>
+          </div>
+          <div class=placing__result>
+            <h2 class=placing__result__title>Сумма</h2>
+            <ul class=placing__result__list>
+              <li class=placing__result__list-item>
+                <h4 class=placing__result__subtitle>Товары:</h4>
+                <span class="js-placing__result__cost placing__result__cost">0</span>
+              </li>
+              <li class=placing__result__list-item>
+                <h4 class=placing__result__subtitle>Доставка:</h4>
+                <span class=placing__result__cost>$ 67.99</span>
+              </li>
+              <li class=placing__result__list-item>
+                <div class=placing__result__underline></div>
+              </li>
+              <li class=placing__result__list-item>
+                <h3 class=placing__result__final-title>Стоимость:</h3>
+                <span class="js-placing__result__final-cost placing__result__final-cost">0</span>
+              </li>
+              <li class="js-last-line placing__result__list-item">
+                <div class=placing__result__underline></div>
+              </li>
+              <li class="js-last-btn placing__result__list-item">
+                <button class="js-placing__result__btn placing__result__btn">Разместить заказ</button>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class=container>
+        <nav class=footer-nav>
+          <a href=# class=footer-nav__el>о нас</a>
+          <a href=#movieList class=footer-nav__el>список</a>
+          <a href=#movieSearch class=footer-nav__el>поиск</a>
+          <a href=# class=footer-nav__el>контакты</a>
+        </nav>
+        <span class=footer-text>Все права готовы - 2026</span>
+      </div>
+    </footer>
+
+    <script src=Store.8b87fb48.js></script>
+    <script src=Store.65b298ed.js></script>
+    <script type=module src=Store.a5a09bf9.js></script>
+    <script type=module src=Store.839b02e0.js></script>
+    <script type=module src=Store.e71e4a1b.js></script>
+  
+
